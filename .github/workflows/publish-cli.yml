@@ -1,0 +1,40 @@
+name: Publish agentvideo CLI to npm (Trusted Publishing OIDC)
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'cli-v*'
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/cli
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          registry-url: 'https://registry.npmjs.org'
+
+      - name: Ensure npm supports OIDC Trusted Publishing
+        run: npm install -g npm@latest
+
+      - name: Install dependencies, typecheck, build & test
+        run: |
+          npm install
+          npm run typecheck
+          npm run build
+          npm test
+
+      - name: Publish to npm via OIDC Trusted Publishing with provenance
+        run: npm publish --provenance --access public
