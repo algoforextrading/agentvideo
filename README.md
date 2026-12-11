@@ -1,5 +1,7 @@
 # AgentVideo — Agent Skill, CLI & Remote MCP (`dev.agentvideo/mcp`)
 
+[![mcptry](https://mcptry.com/badge/dev.agentvideo/mcp)](https://mcptry.com/servers/dev.agentvideo/mcp)
+
 Official open distribution repository for **[AgentVideo](https://agentvideo.dev)** — low-cost adaptive AES-128 HLS video hosting (`$0.002/GB` delivery), customizable ad-free `<avp-player>`, HeyGen AI lip-sync dubbing, spoken transcript search, instant zero-re-encode 9:16 clips, 90-day pull event inbox, and **19 remote MCP tools**.
 
 - **Website & Live Interactive Player Demo:** https://agentvideo.dev
