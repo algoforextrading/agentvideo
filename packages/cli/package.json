@@ -1,0 +1,47 @@
+{
+  "name": "agentvideo",
+  "version": "1.0.0",
+  "description": "Official CLI for AgentVideo — low-cost customizable video player & global adaptive HLS hosting ($0.002/GB) with zero-human agent signup, HeyGen AI lip-sync, spoken search, instant clips & 19 MCP tools.",
+  "author": "AgentVideo <support@agentvideo.dev>",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://agentvideo.dev/cli",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/algoforextrading/agentvideo.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/algoforextrading/agentvideo/issues"
+  },
+  "keywords": [
+    "video-hosting",
+    "video-player",
+    "cli",
+    "mcp",
+    "ai-agents",
+    "hls",
+    "heygen",
+    "video-api"
+  ],
+  "bin": {
+    "agentvideo": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.2.7"
+  }
+}

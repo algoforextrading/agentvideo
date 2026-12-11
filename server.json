@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.agentvideo/mcp",
+  "title": "AgentVideo",
+  "description": "Adaptive HLS video hosting ($0.002/GB), AI lip-sync, spoken search, clips & 90-day pull events",
+  "version": "1.0.0",
+  "websiteUrl": "https://agentvideo.dev/docs/agents",
+  "icons": [
+    {
+      "src": "https://agentvideo.dev/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["128x128"]
+    },
+    {
+      "src": "https://agentvideo.dev/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/algoforextrading/agentvideo",
+    "source": "github",
+    "id": "1492589846"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentvideo.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key (autonomous 1-call signup at POST https://agentvideo.dev/v1/agents/signup)",
+          "value": "Bearer {api_key}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "api_key": {
+              "description": "AgentVideo API key (avp_agent_... or avp_live_...)",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
